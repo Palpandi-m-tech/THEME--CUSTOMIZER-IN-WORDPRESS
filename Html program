@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theme Customizer (Simulation)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+
+    <header>
+        <h1>My WordPress Theme</h1>
+        <p>Customize your look and feel!</p>
+    </header>
+
+    <main>
+        <p>This is a simple example of how theme customization works.</p>
+        <button id="toggle-theme">Toggle Dark/Light</button>
+        <button id="change-font">Change Font</button>
+    </main>
+
+    <footer>
+        <p>© 2025 WordPress Theme Customizer Demo</p>
+    </footer>
+
+    <script>
+        const body = document.body;
+        const toggleThemeBtn = document.getElementById("toggle-theme");
+        const changeFontBtn = document.getElementById("change-font");
+
+        toggleThemeBtn.onclick = () => {
+            body.classList.toggle("dark");
+            body.classList.toggle("light");
+        };
+
+        changeFontBtn.onclick = () => {
+            body.classList.toggle("serif-font");
+        };
+    </script>
+
+</body>
+</html>
